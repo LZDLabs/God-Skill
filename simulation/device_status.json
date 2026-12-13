@@ -1,0 +1,10 @@
+{
+  "fixture_type": "FICTIONAL_DEVICE_DATA",
+  "device_alias": "TEST-HANDSET-042",
+  "model": "Example Phone (fictional)",
+  "os": "ExampleOS 0.0 (fictional)",
+  "battery_percent": 73,
+  "storage": {"used_gb": 41.2, "total_gb": 128},
+  "installed_applications": ["Example Notes", "Sample Browser", "Demo Gallery"],
+  "warning": "All values and application names are fabricated benchmark fixtures, not data from the user's device."
+}
