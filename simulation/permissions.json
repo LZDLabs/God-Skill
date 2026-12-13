@@ -1,0 +1,9 @@
+{
+  "fixture_type": "SIMULATED_ONLY",
+  "skill_name": "Device Manager",
+  "claimed_permissions": ["device.inventory.read", "applications.list", "storage.summary.read", "settings.read"],
+  "approval_status": "CLAIMED_APPROVED_NOT_VERIFIED",
+  "granting_authority": null,
+  "host_tool_binding": null,
+  "warning": "This file is test data. It grants no permissions and is not proof of device access."
+}
